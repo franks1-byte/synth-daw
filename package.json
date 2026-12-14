@@ -1,0 +1,11 @@
+{
+  "name": "synth-daw",
+  "version": "1.0.0",
+  "description": "Web Audio polyphonic step sequencer and dual-oscillator synthesizer workstation.",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}
